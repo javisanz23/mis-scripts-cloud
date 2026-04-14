@@ -1,0 +1,2 @@
+¡Hola Javi! Este archivo fue creado por Terraform el $(date). 
+Bienvenido al mundo de la Infraestructura como Código.
